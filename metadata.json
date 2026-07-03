@@ -1,0 +1,6 @@
+{
+  "name": "Cổng thông tin Hòa bình Việt Nam",
+  "description": "Cổng thông tin tương tác về lập trường phòng chống khủng bố toàn cầu và bạo lực cực đoan của Việt Nam tại Liên hợp quốc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
